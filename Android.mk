@@ -5,5 +5,6 @@
 LOCAL_PATH := $(call my-dir)
 
 ifeq ($(TARGET_DEVICE),mediapadm5lte)
+$(call add-radio-file,firmware/cmr_c00_modem_fw_329_s008.p)
 $(call add-radio-file,firmware/cmr_c00_modem_fw_s007_s008.p)
 endif
