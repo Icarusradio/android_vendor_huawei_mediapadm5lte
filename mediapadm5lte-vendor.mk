@@ -19,4 +19,7 @@ PRODUCT_SOONG_NAMESPACES += \
 PRODUCT_PACKAGES += \
     libril-huawei
 
+PRODUCT_COPY_FILES += \
+    vendor/huawei/mediapadm5lte/firmware/cmr_spc008.bin:$(TARGET_COPY_OUT_VENDOR)/etc/radio/cmr_spc008.bin
+
 $(call inherit-product, vendor/huawei/mediapadm5lte/mediapadm5lte-vendor-blobs.mk)
